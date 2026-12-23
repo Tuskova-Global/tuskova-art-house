@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tuskova Art House | Handmade paintings and children’s art workshops, Hyderabad</title>
+<meta name="description" content="Original handmade paintings, custom art, and fun art workshops for children aged 6 to 15 in Hyderabad. Every sale helps fund a children’s workshop.">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg2:transparent;--bg:#f7f1e6;--card:#fffaf2;--ink:#2b1c24;--main:#6e1b37;--alt:#46295f;--on:#fff8ee;--line:#6e1b3730;--sand:#e6dac6;color-scheme:light}
+:root[data-theme=dark]{--bg2:#382c36;--bg:#2c2229;--card:#41343e;--ink:#f6ece3;--main:#f2b6c7;--alt:#d6bdee;--on:#2a1420;--line:#f2b6c755;--sand:#52424d;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg) radial-gradient(#8a6a4a22 1px,transparent 1px) 0 0/5px 5px;color:var(--ink);font:17px/1.7 Manrope,system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.2}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);color:var(--main);margin-bottom:10px}.sub{max-width:60ch;margin-bottom:26px;opacity:.9}
+[hidden]{display:none!important}a{color:var(--main)}
+nav{position:fixed;z-index:20;top:12px;left:50%;translate:-50%;width:min(1100px,94%);display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px;padding:10px 20px;background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:0 10px 30px #2b1c241f}
+nav a{color:inherit;text-decoration:none;font-size:.9rem;font-weight:600}nav a:hover{color:var(--main);text-decoration:underline}
+nav .logo{font-size:1.25rem;margin-right:auto;color:var(--main)}nav button{border:1px solid var(--line);background:none;color:inherit;border-radius:20px;padding:4px 12px;cursor:pointer}
+section,.pg{padding:70px max(5vw,calc(50% - 540px));scroll-margin-top:90px}
+.btn{display:inline-block;background:var(--main);color:var(--on);border:0;border-radius:30px;padding:11px 24px;font:700 .95rem Manrope,sans-serif;text-decoration:none;cursor:pointer;transition:translate .2s}.btn:hover{translate:0 -3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px}
+.card{all:unset;box-sizing:border-box;display:block;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 10px 16px;transition:translate .3s,box-shadow .3s}.card:hover{translate:0 -6px;box-shadow:0 16px 30px #2b1c2426}.card:focus-visible{outline:3px solid var(--main)}
+.im{position:relative;background:var(--sand);aspect-ratio:1;margin-bottom:10px}.im img{width:100%;height:100%;object-fit:contain;display:block}
+.bd{position:absolute;top:8px;left:8px;background:var(--main);color:var(--on);font:700 .72rem Manrope;padding:2px 10px;border-radius:20px}
+.card h3{font-size:1.1rem}.card p{font-size:.88rem;opacity:.85;line-height:1.45}.pr{font-weight:700;color:var(--main);opacity:1!important}
+.tc a{display:block;text-align:center;font-weight:600;font-size:.9rem;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.chips button{border:1px solid var(--main);background:none;color:var(--main);border-radius:20px;padding:2px 13px;font:600 .85rem Manrope;cursor:pointer;text-transform:capitalize}.chips button[aria-pressed=true]{background:var(--main);color:var(--on)}
+.book{position:relative;width:min(900px,100%);aspect-ratio:1.45;margin:auto;perspective:2400px}
+.leaf{position:absolute;left:50%;top:0;width:50%;height:100%;transform-style:preserve-3d;transform-origin:left;transition:transform 1s cubic-bezier(.6,0,.3,1);cursor:pointer}.leaf.on{transform:rotateY(-180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;background:var(--card);border:1px solid var(--line);padding:4%;display:flex;flex-direction:column;gap:5px;text-align:center}.face .im{flex:1;min-height:0;aspect-ratio:auto}.face b{font:1.05rem Marcellus,serif;color:var(--main)}.face small{font-size:.78rem;line-height:1.35}.back{transform:rotateY(180deg)}
+.sc{display:none;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.sc .card{min-width:78%;scroll-snap-align:center}
+.ctr{text-align:center;margin-top:20px}.ctr .btn{margin:0 4px}
+form{display:grid;gap:14px;max-width:580px}label{font-weight:600;font-size:.92rem}input,textarea,select{width:100%;padding:11px;border:1px solid var(--main);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;margin-top:3px}form .btn{justify-self:start}
+.studio{--main:var(--alt)}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:34px;align-items:start}.two img{width:100%;border-radius:8px}
+dialog{border:0;border-radius:14px;background:var(--card);color:var(--ink);width:min(760px,94vw);margin:auto;padding:0}dialog::backdrop{background:#000b}.dl{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:18px}.dl .im{aspect-ratio:auto;max-height:70vh}
+footer{padding:40px 6vw;text-align:center;border-top:1px solid var(--line)}
+#tk{position:fixed;right:18px;bottom:18px;z-index:30;width:56px;height:56px;border-radius:50%;border:0;background:var(--main);box-shadow:0 8px 20px #0004;cursor:pointer;padding:0;animation:bob 3s ease-in-out infinite}@keyframes bob{50%{translate:0 -5px}}
+#tp{position:fixed;right:18px;bottom:84px;z-index:30;width:min(340px,calc(100vw - 36px));max-height:70vh;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 40px #0004;overflow:hidden}
+.th{background:var(--main);color:var(--on);padding:12px 16px;font:1.1rem Marcellus,serif;display:flex;gap:10px;align-items:center}#tm{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px;min-height:180px}
+.m{max-width:88%;padding:8px 12px;border-radius:14px;font-size:.9rem;line-height:1.45}.m.b{background:var(--sand);align-self:flex-start}.m.u{background:var(--main);color:var(--on);align-self:flex-end}
+#tq{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px}#tq button{border:1px solid var(--main);background:none;color:var(--main);border-radius:16px;padding:2px 10px;font:600 .8rem Manrope;cursor:pointer}#tf{display:flex;gap:6px;padding:8px;border-top:1px solid var(--line)}#tf input{margin:0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rot i:first-child{opacity:1}}
+.studio{}
+:root{--vt:#ece3f2}:root[data-theme=dark]{--vt:#3b3050}
+.eb{font:700 .78rem Manrope;letter-spacing:.16em;text-transform:uppercase;color:var(--main)}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:40px;padding:120px max(5vw,calc(50% - 540px)) 50px}
+.hero h1{font-size:clamp(2.3rem,5vw,3.9rem);color:var(--main);margin:10px 0 8px}.hero h1 .w{display:inline-block;animation:ri .8s both;animation-delay:calc(var(--i)*.08s)}@keyframes ri{from{opacity:0;translate:0 26px}}
+.ul{display:block;width:min(300px,70%);height:14px;margin-bottom:16px}.ul path{stroke:var(--main);stroke-width:3;fill:none;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:dw 1.4s .9s forwards}@keyframes dw{to{stroke-dashoffset:0}}
+.hero p.l{max-width:46ch;font-size:1.1rem}.btns{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 14px}.btn.o{background:none;border:2px solid var(--main);color:var(--main)}.mini{font-size:.88rem;opacity:.8}
+.col{position:relative;height:min(560px,70vw)}.fr{position:absolute;background:var(--card);padding:10px;border-radius:4px;box-shadow:0 18px 40px #2b1c2430;animation:fl 7s ease-in-out infinite alternate}.fr img{width:100%;height:100%;object-fit:contain;background:var(--sand);display:block}
+.f1{width:58%;aspect-ratio:1;left:0;top:0;rotate:-3deg}.f2{width:50%;aspect-ratio:1;right:0;top:20%;rotate:3deg;animation-delay:-2s}.f3{width:46%;aspect-ratio:1;left:14%;bottom:0;rotate:-1deg;animation-delay:-4s}@keyframes fl{to{translate:0 -12px}}
+.flt{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));max-width:none}
+.ws{background:var(--vt);--main:var(--alt)}.ws h3{font:1.4rem Marcellus,serif;color:var(--alt);margin:34px 0 4px}.fg img{width:100%;border-radius:10px;display:block}.fg figcaption{font-size:.85rem;margin-top:8px;opacity:.85}
+.cds{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin:14px 0}.cd{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;font-size:.95rem}.cd b{font:1.15rem Marcellus,serif;color:var(--alt);display:block;margin-bottom:4px}
+.ws .chips button{cursor:default}.ft{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;text-align:left;max-width:1080px;margin:0 auto 20px}footer small{opacity:.7}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:110px}.col{height:340px}.book{display:none}.sc{display:flex}.dl{grid-template-columns:1fr}section,.pg{scroll-margin-top:130px}}
+section:nth-of-type(even){background:var(--bg2)}.ws{background:var(--vt)!important}
+.stamp{position:absolute;top:50%;left:50%;translate:-50% -50%;rotate:-12deg;font:700 1.7rem Marcellus,serif;letter-spacing:.2em;text-transform:uppercase;color:#fff8ee;background:#6e1b37d9;border:3px solid #fff8ee;padding:2px 14px 2px 20px;border-radius:6px;box-shadow:0 6px 18px #0006}.card.sd .im img{filter:saturate(.8) brightness(.9)}
+.mq{overflow:hidden}.mt{display:flex;gap:22px;width:max-content;animation:mq 70s linear infinite}.mq:hover .mt{animation-play-state:paused}.mt .tc{width:230px}@keyframes mq{to{translate:calc(-50% - 11px)}}
+.pf{position:relative;aspect-ratio:4/5;background:var(--main);border-radius:14px;overflow:hidden;display:grid;place-items:center;color:var(--on);font:4rem Marcellus,serif}.pf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ab{display:grid;grid-template-columns:minmax(200px,300px) 1fr;gap:40px;align-items:start}.ab p+p{margin-top:12px}@media(max-width:700px){.ab{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.mq{overflow-x:auto}.mt{animation:none!important}}
+.dot{position:absolute;right:10px;bottom:10px;width:22px;height:22px;border-radius:50%;background:#d6283c;border:3px solid #fffaf2;box-shadow:0 2px 8px #0005}.sold{display:inline-flex;align-items:center;gap:6px;margin-left:8px;font:700 .68rem Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#d6283c;vertical-align:middle}.sold::before{content:"";width:8px;height:8px;border-radius:50%;background:#d6283c}:root[data-theme=dark] .sold{color:#ff8d9b}
+.th{justify-content:space-between}#tx{background:none;border:0;color:inherit;font-size:1.6rem;line-height:1;cursor:pointer}.lg{opacity:.28;display:inline-flex;padding:4px}.lg:hover{opacity:1}
+</style></head><body>
+<nav><a class="logo" href="#home">Tuskova Art House</a><a href="#shop">Shop</a><a href="#custom">Custom</a><a href="#search">Search</a><a href="#workshops">Workshops</a><a href="#about">About</a><a href="#testimonials">Reviews</a><a href="#order">Order</a><button id="mode">Dark</button><a class="lg" href="admin.html" aria-label="Artist login" title="Artist login"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></a></nav><div id="hv">
+
+<header class="hero" id="home"><div><span class="eb">Handmade in Hyderabad</span>
+<h1>Original art for your walls. Creative joy for children.</h1>
+<svg class="ul" viewBox="0 0 300 14" preserveAspectRatio="none"><path pathLength="1" d="M3 9C70 2 130 13 297 5"/></svg>
+<p class="l">Handmade paintings and custom artwork, plus art workshops that help children discover what they love to make.</p>
+<div class="btns"><a class="btn" href="#shop">Shop paintings</a><a class="btn o" href="#workshops">Explore workshops</a></div>
+<p class="mini">Delivery included · Custom orders welcome · Workshops for ages 6 to 15</p></div>
+<div class="col"><div class="fr f1"><img data-i="44" alt=""></div><div class="fr f2"><img data-i="53" alt=""></div><div class="fr f3"><img data-i="17" alt=""></div></div></header>
+
+<section id="shop"><h2>Ready to take home</h2><p class="sub">Original paintings, finished and ready to hang. Tap a painting to see it larger. Delivery is included in the price.</p><div class="grid" id="g-sale"></div>
+<p class="sub" style="margin-top:22px">New pieces arrive often. <a href="https://www.instagram.com/laach_art_zone/">Follow us on Instagram</a> to see them first, or <a href="#custom">ask for a painting made just for you</a>.</p></section>
+
+<section id="custom"><h2>Made just for you</h2><p class="sub">Have an idea? A favourite pet, a place you love, a pattern for your wall or a tattoo design. Share it and we will turn it into a painting. You get a clear price before we begin. Here is some of our work.</p><div class="grid" id="g-cu"></div></section>
+
+<section id="search"><h2>Find a painting you’ll love</h2><p class="sub">Choose a filter, or type what you are looking for.</p>
+<form class="flt" onsubmit="return false"><input id="q" type="search" placeholder="Try: elephant, sunset, butterfly" aria-label="Search">
+<select id="wh" aria-label="Show"><option value="all">All works</option><option value="sale">Ready to buy</option><option value="custom">Custom samples</option><option value="sketch">Sketchbook</option><option value="sold">Sold</option></select>
+<select id="md" aria-label="Medium"></select><select id="sb" aria-label="Subject"></select></form>
+<div class="chips" id="tg" hidden></div><p id="cnt" role="status" class="mini"></p><div class="grid" id="sr"></div></section>
+
+<section id="sketchbook" class="ctr"><h2>From the sketchbook</h2><p class="sub" style="margin-inline:auto">Pen, pencil and colour studies. Turn the pages.</p><div class="book" id="book"></div><div class="sc" id="sc"></div><button class="btn" id="prev">Previous page</button><button class="btn" id="next">Turn the page</button></section>
+
+<section id="workshops" class="ws"><div class="two"><div><span class="eb">Children’s Art Studio</span><h2 style="margin-top:8px">Where every child makes something to be proud of</h2>
+<p>Our workshops are for children aged 6 to 15. No experience needed, just curiosity. We bring the colour, the games and the gentle guidance, and every child goes home with art they made themselves.</p>
+<p style="margin-top:12px">Each session is shaped around your group, and it is supported by the sale of Laasya’s paintings, so the studio can reach more children.</p>
+<div class="btns"><a class="btn" href="#book-a-call">Plan a workshop</a></div></div>
+<figure class="fg"><img id="wimg" alt="A butterfly painted across two hands"><figcaption>Painting on hands, one of the playful ways we get children started.</figcaption></figure></div>
+<h3>What a session feels like</h3><div class="cds"><div class="cd"><b>A playful start</b>Colour games to warm up, make friends and get brushes moving.</div><div class="cd"><b>Learning by doing</b>Gentle guidance, then room for each child’s own ideas.</div><div class="cd"><b>Every child celebrated</b>Everyone’s work is shown and cheered, not judged.</div><div class="cd"><b>Safe and supervised</b>We work with your staff present, and share no photos of children without permission.</div></div>
+<h3>Made for every age</h3><div class="cds"><div class="cd"><b>Ages 6 to 9</b>Finger painting, colours and shapes, and animals that come to life.</div><div class="cd"><b>Ages 10 to 12</b>Landscapes, textures and simple techniques to try.</div><div class="cd"><b>Ages 13 to 15</b>Shading, composition and finding a style of their own.</div></div>
+<h3>We come to you</h3><div class="chips" style="margin-bottom:40px"><button>Schools</button><button>Playschools</button><button>Summer camps</button><button>Apartment communities</button><button>Children’s homes</button></div>
+<h3>Ready to plan one?</h3><p class="sub">Tell us about your group and we will call you to plan it together.</p><p><button class="btn" id="wbtn">Plan a workshop</button></p></section>
+
+<section id="about"><div class="ab"><div class="pf"><img src="photos/laasya.jpg" alt="Laasya V" onerror="this.remove()"><span>LV</span></div><div><span class="eb">The artist</span><h2 style="margin-top:8px">Meet Laasya V</h2><p>Art found me early. As a child, I would stand in front of the paintings on our living-room walls and try to recreate them, stroke by stroke, until my copies slowly started to look like my own. That habit of looking closely and trying again has never left me.</p><p><a class="btn o" href="#artist">Read more</a></p></div></div></section>
+
+<section id="testimonials"><h2>Paintings that found a home</h2><p class="sub">These pieces now hang in homes across the city and beyond. If one of them is yours, we would love to hear how it looks on your wall.</p><div class="mq"><div class="mt" id="g-rev"></div></div><p class="ctr"><button class="btn" id="seeall">See all</button></p></section>
+
+<section id="order"><h2>Order or enquire</h2><p class="sub">Share your idea or pick a painting. We reply with a clear price: share your idea, get a quote, receive your painting.</p><form data-s="Art order">
+<label>Your name<input name="Name" required></label><label>Phone or WhatsApp (optional)<input name="Phone" type="tel"></label>
+<label>I would like<select name="Type"><option>A ready painting</option><option>A custom painting</option><option>A gift</option><option>A tattoo design</option></select></label>
+<label>Finish<select name="Finish" class="fin"></select></label><input type="hidden" name="ItemId" id="oid"><label>Tell us about it<textarea name="Details" id="req" rows="4" required></textarea></label><button class="btn">Email my order</button><p role="status"></p></form></section>
+
+</div><div id="av" hidden><section id="artist" style="padding-top:140px"><p><a href="#about">← Back to the website</a></p><div class="ab" style="margin-top:20px"><div class="pf"><img src="photos/laasya.jpg" alt="Laasya V" onerror="this.remove()"><span>LV</span></div><div><span class="eb">The artist</span><h2 style="margin-top:8px">Meet Laasya V</h2><p>Art found me early. As a child, I would stand in front of the paintings on our living-room walls and try to recreate them, stroke by stroke, until my copies slowly started to look like my own. That habit of looking closely and trying again has never left me.</p><p>Today I paint animals, landscapes, patterns and tattoo designs, and I love a piece most when it feels alive. I am a computer science graduate and I work in tech, but painting is where I slow down.</p><p>Along the way, I discovered what I most enjoy: bringing the natural world to life in colour, and helping children do the same. In a world full of screens, art stays wonderfully human. There is no single right answer, only imagination, and every child leaves a colourful signature in whatever they make.</p><p>That is why Tuskova Art House has two sides that belong together. Part of every painting sale supports our children’s workshops, and the workshops give the paintings a bigger purpose.</p></div></div></section></div>
+<footer><div class="ft"><div><b class="logo" style="font-size:1.3rem;color:var(--main)">Tuskova Art House</b><p>by <a href="https://tuskovaglobal.com">Tuskova Global</a></p></div><div><b>Find us</b><p>Hyderabad and Secunderabad, Telangana, India</p></div><div><b>Connect</b><p id="soc"></p></div></div><small>© 2026 Tuskova Art House by Tuskova Global · We count visits anonymously to improve this site.</small></footer>
+
+<dialog id="lb"><div class="dl" id="dl"></div><p style="text-align:center;padding-bottom:14px"><button class="btn" onclick="lb.close()">Close</button></p></dialog>
+<dialog id="wd"><div style="padding:22px"><h3 style="font:1.4rem Marcellus,serif;color:var(--alt)">Plan a workshop with us</h3><p class="sub">Tell us about your group and we will call you to plan it together.</p><form data-s="Workshop call request"><label>Your name<input name="Name" required></label><label>School, organisation or community<input name="Organisation"></label><label>Phone number<input name="Phone" type="tel" required></label><label>Approximate number of children<input name="Children" type="number" min="1"></label>
+<label>Age group<select name="Ages"><option>6 to 9</option><option>10 to 12</option><option>13 to 15</option><option>Mixed ages</option></select></label><label>Best date and time for a call<input name="Call time" type="datetime-local" required></label><button class="btn">Email my request</button><p role="status"></p></form></div><p style="text-align:center;padding-bottom:14px"><button class="btn o" onclick="wd.close()">Close</button></p></dialog>
+<dialog id="rd"><div class="dl" id="rv"></div><p style="text-align:center;padding-bottom:14px"><button class="btn" onclick="rd.close()">Close</button></p></dialog>
+
+<button id="tk" aria-label="Chat with Tuko"><svg viewBox="0 0 40 40" width="38"><circle cx="20" cy="21" r="16" fill="#fff8ee"/><circle cx="14" cy="19" r="2.4" fill="#2b1c24"/><circle cx="26" cy="19" r="2.4" fill="#2b1c24"/><path d="M13 26q7 6 14 0" stroke="#2b1c24" fill="none" stroke-width="2" stroke-linecap="round"/><path d="M27 4l8 8" stroke="#ffb100" stroke-width="3.5" stroke-linecap="round"/></svg></button>
+<div id="tp" hidden role="dialog" aria-label="Chat with Tuko"><div class="th"><span>Tuko · Art House helper</span><button id="tx" aria-label="Close chat">×</button></div><div id="tm" aria-live="polite"></div><div id="tq"></div><form id="tf" onsubmit="return false"><input id="ti" placeholder="Ask me anything…" aria-label="Your question"><button class="btn">Send</button></form></div>
+
+
+<script src="config.js"></script>
+<script>
+const API=(window.TUSKOVA||{}).API||"";
+const SID=(()=>{try{return localStorage.sid||(localStorage.sid=Math.random().toString(36).slice(2,10))}catch{return"x"}})();
+const EV=[];
+const track=(t,id="")=>{if(API)EV.push({t,id:String(id),ts:new Date().toISOString(),d:innerWidth<800?"mobile":"desktop",r:document.referrer?new URL(document.referrer).hostname:""})};
+const flush=()=>{if(!EV.length)return;fetch(API,{method:"POST",body:JSON.stringify({action:"events",sid:SID,events:EV.splice(0,40)}),keepalive:true,mode:"no-cors"}).catch(()=>{})};
+setInterval(flush,15000);addEventListener("visibilitychange",()=>document.hidden&&flush());track("visit");
+async function send(kind,data){if(!API)return false;try{const r=await fetch(API,{method:"POST",body:JSON.stringify({action:"submit",kind,sid:SID,data})}),j=await r.json();return !!j.ok}catch{return false}}
+const CATP=(async()=>{if(!API)return null;let c=null;try{c=JSON.parse(localStorage.cat)}catch{}
+ const f=fetch(API+"?action=catalogue").then(r=>r.json()).then(j=>{try{localStorage.cat=JSON.stringify(j)}catch{}return j}).catch(()=>null);
+ return c||await Promise.race([f,new Promise(r=>setTimeout(()=>r(null),1500))])})();
+</script>
+<script>
+const EMAIL=""; // add your email here when it exists
+const REVIEW_ENDPOINT=""; // paste a form-service URL to receive review photos
+const SHOW_SOLD_PRICES=false; // sold prices below are estimates, check before showing
+const FIN=["Stretched canvas, unframed","Canvas in a wooden frame","Framed under glass or acrylic sheet","Laminated paper artwork","Mounted on board","Other"];
+
+const raw=`1|Squirrel on a Blossom Branch|Detailed blue-pen squirrel nibbling on a flowering branch|pen,animals,squirrel,nature
+2|Wading Flamingo|Flamingo stepping through shallow water, drawn in loose purple pen|pen,birds,flamingo
+3|Shiva and the Trishul|Half-face of Shiva merged with a trishul and coiled cobra|spiritual,tattoo design,shiva
+4|A Girl and Her Lion|A girl in traditional dress gently touching a lion on a rock|storytelling,animals,shading
+5|Under the Blossoms|Two figures beneath pink blossom branches|blossoms,anime-style,pink
+6|Worlds Apart|A woman in a patterned gown and a man standing back to back, divided by a line|anime-style,couple,pattern work
+7|Seahorse in White|White linework seahorse on dark brown paper|marine,line art,tattoo design
+8|Blue Sea Dragon|Spiky blue sea slug drawn in dramatic pen shading|marine,pen,tattoo design
+9|Dolphin at Play|Dolphin leaping towards a ball, filled with spiral patterns|marine,patterns,tattoo design
+10|Drifting Jellyfish|Jellyfish trailing patterned tentacles beside coral tubes|marine,pen,detail work
+11|Octopus in Scribble Line|Octopus with curling arms built from scribbled pen lines|marine,pen,texture
+12|Coiled Dragon|Winged dragon looping into an infinity shape|fantasy,pen,tattoo design,dragon
+13|Squirrel with a Nut|Warm coloured-pencil squirrel holding a nut|colour sketch,animals,squirrel
+14|Blue and Gold Butterfly|Butterfly in blue, violet and yellow pencil|colour sketch,butterfly,nature
+15|Curve-Billed Songbird|Olive and gold bird with a long curved beak|colour sketch,birds
+16|Yellow Bird on a Branch|Bright yellow bird with a black bib on a brown twig|colour sketch,birds
+17|Monarch on Wood|Monarch butterfly feeding on a pink flower, painted on wood|wood painting,butterfly,acrylic
+18|Honeybee and Lavender|Bee hovering above blue lavender|wood painting,floral,acrylic
+19|Toucan on a Branch|Toucan with a colourful beak on a mossy branch|wood painting,birds,tropical
+20|Winter Cardinal|Red cardinal on a snow-dusted branch|wood painting,birds,winter
+21|Hummingbird in Flight|Emerald and blue hummingbird hovering on warm wood grain|wood painting,birds,hummingbird
+22|Rosy Songbird on a Branch|Round pink and yellow bird beneath green leaves|wood painting,birds,nature
+23|Lady in Teal and Coral|Poised silhouette in a teal headwrap and coral skirt|wood painting,tribal-style,silhouette
+24|Lady in Blue and Gold|Slender figure in blue and gold with a tall headwrap|wood painting,tribal-style,figure
+25|The Dancer|Silhouette with raised arms in red and green, mid-dance|wood painting,tribal-style,dance
+26|Lady in Burgundy|Elongated figure in maroon and black on a gold-toned board|wood painting,tribal-style,elegant
+27|Indigo Walk|Figure in deep blues with a tall headwrap, striding forward|wood painting,tribal-style,blue
+28|Lady in Red and Black|Figure with open hands and a tall red-and-black headwrap|wood painting,tribal-style,bold
+29|Breathless Earth|A masked figure with an oxygen tank rests among tree stumps beneath a red sun|colour sketch,environment,concept art
+30|Harvest Under a Golden Sun|A woman carrying a bundle through green fields, with red hills and an acacia silhouette|colour sketch,landscape,farm life
+31|Festive Kalash|Decorated kalash with coconut and leaves, marigold garland, cut mango and a mandala|colour sketch,indian festival,still life
+32|Cosmic Turtle|A sea turtle whose shell holds the sun and planets|colour sketch,turtle,space,fantasy
+33|The Lion Shield|Lion portrait inside a cracked stone-teal round shield|round canvas,lion,wall art
+34|Night Flight|Luminous clouds floating over dotted fields of light, seen from above|canvas,night sky,landscape
+35|Mountain Drive|A driver’s view down a winding road towards snowy peaks|canvas,landscape,road trip
+36|Balance of Opposites|Two opposite dragons, one blue and one orange, around a yin-yang|canvas,fantasy,dragon,symbolism
+37|Dance of the Cranes|Two cranes with crossed necks beneath a red blossom branch|canvas,birds,monochrome
+38|Elephant Family March|A herd of adults and calves walking across turquoise|canvas,elephants,wildlife
+39|Calla Lilies at Night|Purple and white calla lilies on dark teal|canvas,florals,contrast
+40|Hummingbird and Orange Blossom|Blue-and-white hummingbird at an orange flower on sunny yellow|canvas,birds,florals,hummingbird
+41|Up, Up and Away|A house lifted by colourful balloons into a turquoise sky|canvas,whimsical,sky,balloons
+42|Girl with the Teal Eye|Anime-style girl with a swept black fringe against red and pink zigzags|canvas,anime-style,bold colour
+43|Colourful Vessels|Soft-shaded jugs, vases and bowls on a warm table|canvas,still life,pottery
+44|Four Seasons, Four Trees|Autumn, winter, spring and summer trees in four vivid panels|canvas,seasons,trees,landscape
+45|Calla Lily Abstract|Long stems and a single bloom in warm earth tones|canvas,abstract,florals
+46|Bridge to the Moon|Two friends holding hands on a rope bridge before a giant glowing moon|canvas,night sky,friendship,silhouette
+47|Krishna’s Melody|Flute-playing Krishna beneath a peacock feather at sunset|canvas,spiritual,silhouette,sunset
+48|Hidden Eyes|Watchful eyes tucked inside petal-like shapes in bright colours|canvas,abstract,surreal
+49|Lilies and Butterfly|Coral tiger lilies with a magenta-and-black butterfly|florals,butterfly,colour work
+50|Lonely Perch|A tiny cat silhouette on a bare branch against a fiery sky|canvas,cat,sunset,silhouette
+51|The Red Path|A rust-red path winding through green hills towards mountains|canvas,landscape,nature
+52|Butterfly Hands|A butterfly painted across two hands|hand painting,workshops
+53|Gentle Giant|A front-facing elephant in greys on bright orange-yellow|canvas,elephants,wildlife
+54|Elephant in Ink|Elephant sketched in blue pen with warm red accents|sketch,pen,elephants
+55|Bonsai in Gold|A twisted bonsai with layered blue, orange and green foliage on gold|canvas,bonsai,abstract
+56|The Sad Shark|A small shark with big tearful eyes resting on the seabed|sketch,pen,shark,cute`;
+const P={3:900,13:800,33:3000,34:1800,35:1800,36:2200,37:2200,38:2200,39:1600,40:1800,41:1500,43:1400,44:2500,46:1800,47:1800,50:1800,51:1800,53:2000,54:1200,55:1500};
+const R=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i);
+const SOLD=new Set([3,13,33,34,35,37,38,39,40,41,43,44,46,47,51,53,54,55].map(String)),SALE=[36,50].map(String);
+const SK=[...R(1,16),31,32,54,56].map(String),CU=[...R(17,29),...R(33,44),48,49,50,53,55].map(String);
+
+const SOC=[["Instagram","https://www.instagram.com/laach_art_zone/"]]; // add more: ["Facebook","https://..."]
+(async()=>{const cat=await CATP;
+const D={};raw.split("\n").forEach(r=>{const[n,t,d,g]=r.split("|");D[n]={n,t,d,g:g.split(","),p:P[n]}});
+if(D[52])D[52].hid=1;
+if(cat&&cat.items&&cat.items.length){Object.keys(D).forEach(k=>delete D[k]);SOLD.clear();SALE.length=SK.length=CU.length=0;
+ cat.items.forEach(x=>{const id=String(x.id);D[id]={n:id,t:x.title,d:x.desc,g:String(x.tags||"").split(",").map(s=>s.trim().toLowerCase()).filter(Boolean),p:+x.price||0,img:x.img,med:x.medium,hid:x.status=="Workshop only"};if(x.status=="Sold")SOLD.add(id);if(x.status=="Ready")SALE.push(id);if(x.custom)CU.push(id);if(x.sketch)SK.push(id)});
+ const so={};cat.items.forEach(x=>so[String(x.id)]=+x.sketchOrder||999);SK.sort((a,b)=>so[a]-so[b])}
+const WK=Object.keys(D).find(k=>D[k].hid)||"52";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],src=n=>(typeof INLINE!="undefined"&&INLINE[n])||(D[n]&&D[n].img)||`photos/${n}.jpg`,rs=p=>"₹"+p.toLocaleString("en-IN");
+const card=(n,t)=>{const x=D[n],s=SOLD.has(n);return`<button class="card${s?" sd":""}" data-n="${n}"><div class="im"><img loading="lazy" src="${src(n)}" alt="${x.t}">${s?'<span class="dot"></span>':t?`<span class="bd">${t}</span>`:""}</div><h3>${x.t}${s?'<span class="sold">Sold</span>':""}</h3><p>${x.d}</p>${x.p&&(!s||SHOW_SOLD_PRICES)?`<p class="pr">${rs(x.p)} · delivery included</p>`:""}</button>`};
+function pager(el,get,cf,em){let k=4;const b=document.createElement("p");b.className="ctr";b.innerHTML='<button class="btn o">More</button>';el.after(b);
+ const r=z=>{if(z)k=4;const l=get();el.innerHTML=l.slice(0,k).map(cf).join("")||em||"";b.hidden=k>=l.length};b.firstChild.onclick=()=>{k+=8;r()};return r}
+$("#g-sale").innerHTML=SALE.map(n=>card(n,"Ready to ship")).join("");pager($("#g-cu"),()=>CU,n=>card(n))(1);
+{const q=[...SOLD].map(n=>`<div class="tc">${card(n)}<a href="#review-${n}">Share your review</a></div>`).join("");$("#g-rev").innerHTML=q+q}
+$$("[data-i]").forEach(i=>i.src=src(i.dataset.i));$("#wimg").src=src(WK);$$(".fin").forEach(s=>s.innerHTML=FIN.map(f=>`<option>${f}</option>`).join(""));
+$(".hero h1").innerHTML=$(".hero h1").textContent.split(" ").map((w,i)=>`<span class="w" style="--i:${i}">${w}</span>`).join(" ");
+$("#soc").innerHTML=SOC.map(([n,u])=>`<a href="${u}">${n}</a>`).join(" · ")+(EMAIL?` · <a href="mailto:${EMAIL}">Email</a>`:"");
+
+// sketchbook
+const face=(n,c)=>!D[n]?`<div class="face ${c}"></div>`:`<div class="face ${c}"><div class="im"><img src="${src(n)}" alt="${D[n].t}"></div><b>${D[n].t}</b><small>${D[n].d}</small></div>`;
+$("#book").innerHTML=R(0,Math.ceil(SK.length/2)-1).map(i=>`<div class="leaf">${face(SK[2*i],"")}${face(SK[2*i+1],"back")}</div>`).join("");$("#sc").innerHTML=SK.map(n=>card(n)).join("");
+const lv=$$(".leaf");let pg=0;const turn=p=>{pg=Math.max(0,Math.min(lv.length,p));lv.forEach((l,i)=>{l.classList.toggle("on",i<pg);l.style.zIndex=i<pg?i:lv.length-i})};
+$("#next").onclick=()=>turn(pg===lv.length?0:pg+1);$("#prev").onclick=()=>turn(pg-1);lv.forEach((l,i)=>l.onclick=()=>turn(i<pg?i:i+1));turn(0);
+
+// search
+const MED=n=>D[n].med||(+n<=12||+n==54||+n==56?"Pen and pencil art":[13,14,15,16,29,30,31,32,49].includes(+n)?"Colour sketch":+n>=17&&+n<=28?"Wood painting":"Canvas painting");
+const SUBJ={"Animals":["animals","squirrel","lion","elephants","cat","shark","turtle","wildlife"],"Birds":["birds","flamingo","hummingbird"],"Sea life":["marine"],"Flowers and nature":["florals","floral","nature","trees","bonsai","blossoms","butterfly","seasons"],"Landscapes":["landscape","night sky","farm life"],"People and figures":["silhouette","figure","tribal-style","anime-style","couple","friendship","dance","storytelling"],"Fantasy":["fantasy","dragon","space","whimsical","symbolism"],"Abstract and patterns":["abstract","patterns","surreal","pattern work","texture"],"Spiritual":["spiritual"]};
+const ST={q:"",t:new Set(),w:"all",m:"all",s:"all"},WH={all:()=>1,sale:n=>SALE.includes(n),custom:n=>CU.includes(n),sketch:n=>SK.includes(n),sold:n=>SOLD.has(n)};
+$("#md").innerHTML='<option value="all">Any medium</option>'+["Canvas painting","Wood painting","Colour sketch","Pen and pencil art"].map(m=>`<option>${m}</option>`).join("");
+$("#sb").innerHTML='<option value="all">Any subject</option>'+Object.keys(SUBJ).map(m=>`<option>${m}</option>`).join("");
+let LIST=[];const rsr=pager($("#sr"),()=>LIST,n=>card(n),"<p>No match yet. Try another filter, or ask for a custom painting.</p>");
+function find(){const base=Object.keys(D).filter(n=>!D[n].hid&&WH[ST.w](n)&&(ST.m=="all"||MED(n)==ST.m)&&(ST.s=="all"||D[n].g.some(t=>SUBJ[ST.s].includes(t)))&&(D[n].t+" "+D[n].d+" "+D[n].g).toLowerCase().includes(ST.q));
+ const fq={};base.forEach(n=>D[n].g.forEach(t=>fq[t]=(fq[t]||0)+1));ST.t.forEach(t=>fq[t]||ST.t.delete(t));
+ const l=base.filter(n=>[...ST.t].every(t=>D[n].g.includes(t))),act=ST.w!="all"||ST.m!="all"||ST.s!="all"||ST.t.size;
+ $("#tg").hidden=!act;$("#tg").innerHTML=Object.keys(fq).sort((a,b)=>fq[b]-fq[a]).slice(0,14).map(t=>`<button data-tag="${t}" aria-pressed="${ST.t.has(t)}">${t}</button>`).join("");
+ LIST=l;rsr(1);$("#cnt").textContent=l.length+" works"}
+$("#tg").onclick=e=>{const t=e.target.dataset.tag;if(t){ST.t.has(t)?ST.t.delete(t):ST.t.add(t);find()}};
+$("#q").oninput=e=>{ST.q=e.target.value.toLowerCase();find()};
+[["#wh","w"],["#md","m"],["#sb","s"]].forEach(([i,k])=>$(i).onchange=e=>{ST[k]=e.target.value;ST.t.clear();find()});find();
+$("#seeall").onclick=()=>{Object.assign(ST,{t:new Set(),w:"sold",m:"all",s:"all"});$("#wh").value="sold";$("#md").value=$("#sb").value="all";find();$("#search").scrollIntoView()};
+
+// larger view
+const lb=$("#lb"),rd=$("#rd"),wd=$("#wd");window.lb=lb;window.rd=rd;window.wd=wd;$("#wbtn").onclick=()=>wd.showModal();wd.onclick=e=>{if(e.target===wd)wd.close()};wd.onclose=()=>{if(location.hash=="#book-a-call")location.hash="workshops"};
+function show(n){track("open",n);const x=D[n],s=SOLD.has(n),sale=SALE.includes(n);
+ $("#dl").innerHTML=`<div class="im"><img src="${src(n)}" alt="${x.t}"></div><div><h3>${x.t}</h3><p>${x.d}</p><div class="chips">${x.g.map(t=>`<button data-t="${t}">${t}</button>`).join("")}</div>${x.p&&(!s||SHOW_SOLD_PRICES)?`<p class="pr">${rs(x.p)} · delivery included</p>`:""}${s?"<p><b>Sold.</b> We can paint something similar for you.</p>":""}<a class="btn" href="#order" data-ask="${s?"Something like":"I want to buy"}: ${x.t}" data-id="${n}">${sale?"Buy this painting":"Ask about this"}</a></div>`;lb.showModal()}
+lb.onclick=e=>{if(e.target===lb)lb.close()};
+document.addEventListener("click",e=>{const c=e.target.closest("[data-n]");if(c)return show(c.dataset.n);
+ const t=e.target.closest("[data-t]");if(t){Object.assign(ST,{t:new Set([t.dataset.t]),w:"all",m:"all",s:"all"});["#wh","#md","#sb"].forEach(i=>$(i).value="all");find();lb.close();$("#search").scrollIntoView();return}
+ const a=e.target.closest("[data-ask]");if(a){$("#req").value=a.dataset.ask;$("#oid").value=a.dataset.id||"";track("ask",a.dataset.id||"");lb.close();if(location.hash=="#order")$("#order").scrollIntoView()}});
+
+// review pop-up (share links like tuskova.info/#review-33)
+function review(n){const x=D[n];$("#rv").innerHTML=`<div class="im" style="aspect-ratio:auto"><img src="${src(n)}" alt="${x.t}"></div><form id="rf" style="max-width:none"><h3>Review: ${x.t}</h3><label>Your full name<input name="Full name" required></label><label>Finish you received<select name="Finish">${FIN.map(f=>`<option>${f}</option>`).join("")}</select></label>
+<label>Your rating<select name="Rating"><option>5 stars</option><option>4 stars</option><option>3 stars</option><option>2 stars</option><option>1 star</option></select></label><label>Your review<textarea name="Review" rows="3" required></textarea></label>
+<label><input type="checkbox" required style="width:auto"> Tuskova Art House may show my name, review and photo on its website and social pages.</label><input type="hidden" name="Painting" value="${x.t}"><button class="btn">Send my review</button><p role="status"></p></form>`;
+ $("#rf").onsubmit=async e=>{e.preventDefault();const f=e.target,m=f.querySelector("[role=status]");m.textContent="Sending…";const ok=await send("review",Object.fromEntries(new FormData(f)));m.textContent=ok?"Thank you! Your review has been sent.":API?"Sorry, that did not send. Please try again in a moment.":"Reviews open very soon. Thank you for your patience!";if(ok)f.reset()};rd.showModal()}
+rd.onclose=()=>{if(location.hash.startsWith("#review"))location.hash="testimonials"};
+function route(){const id=location.hash.slice(1),hv=$("#hv"),av=$("#av");
+ if(id=="artist"){hv.hidden=true;av.hidden=false;scrollTo(0,0);return}hv.hidden=false;av.hidden=true;
+ if(id=="book-a-call"){if(!wd.open)wd.showModal();$("#workshops").scrollIntoView();return}if(wd.open)wd.close();
+ if(/^review-.+$/.test(id)&&SOLD.has(id.slice(7))){if(!rd.open)review(id.slice(7));$("#testimonials").scrollIntoView()}else{if(rd.open)rd.close();if(id&&document.getElementById(id))document.getElementById(id).scrollIntoView()}}
+addEventListener("hashchange",route);route();
+
+// light and dark
+const th=t=>{document.documentElement.dataset.theme=t;$("#mode").textContent=t=="dark"?"Light":"Dark";try{localStorage.setItem("theme",t)}catch{}};
+let sv="light";try{sv=localStorage.getItem("theme")||"light"}catch{}th(sv);$("#mode").onclick=()=>th(document.documentElement.dataset.theme=="dark"?"light":"dark");
+
+// forms open the visitor's email app
+$$("form[data-s]").forEach(f=>f.onsubmit=async e=>{e.preventDefault();const m=f.querySelector("[role=status]");m.textContent="Sending…";const k=f.dataset.s=="Art order"?"order":"workshop",ok=await send(k,Object.fromEntries(new FormData(f)));m.innerHTML=ok?"Thank you! We have your request and will be in touch soon.":API?"Sorry, that did not send. Please try again in a moment.":"Online requests open very soon. Please message us on Instagram for now.";if(ok){f.reset();if(k=="workshop")setTimeout(()=>wd.close(),1800)}});
+
+// Tuko the helper (edit the answers freely)
+const FAQ=[
+["What do you sell?","sell buy paint art shop available","We sell original handmade paintings and sketches. Ready ones are in the <a href='#shop'>shop</a>, and you can browse everything on the <a href='#search'>search page</a>."],
+["Custom painting","custom commission order idea make","Yes! We paint pets and animals, landscapes, patterns and tattoo designs from your idea (we don’t do portraits). Send your idea on the <a href='#order'>order form</a> and we will send a price before you pay."],
+["How much?","price cost rate much budget","Ready paintings show their price. Custom paintings depend on size, detail and time, so we quote after hearing your idea. Delivery is included in the price."],
+["Do you deliver?","deliver ship courier delivery post","Yes, delivery is included in the painting price. We confirm it for your city when you order."],
+["How long does it take?","long time days weeks wait","A custom painting usually takes around 3 to 4 weeks, depending on size. We confirm the date before you pay."],
+["Kids’ workshops","workshop kids children class camp school","Our Children’s Art Studio runs fun, hands-on workshops for schools, playschools, summer camps, apartments and children’s homes. <a href='#workshops'>Read more</a>."],
+["What ages?","age old years young","Workshops are for children aged 6 to 15, with activities matched to each age group."],
+["How do sales help?","help support fund share percentage charity donate","A share of every painting sale goes towards the children’s workshops we host.."],
+["Book a call","book call visit apartment community","Fill in the <a href='#book-a-call'>Book a call</a> form and we will plan a workshop with you."],
+["Review a painting","review feedback testimonial bought","Thank you! Use the personal review link we sent you. If you can’t find it, send us a message on Instagram and we will resend it."],
+["Contact","contact email phone whatsapp reach","The quickest way is the <a href='#order'>order form</a> or a message on <a href='https://www.instagram.com/laach_art_zone/'>Instagram</a>. An email address is coming soon."],
+["Hello","hi hello hey hii namaste greetings morning evening","Hello! I’m Tuko, the Tuskova Art House helper. Ask me about our paintings, custom orders or children’s workshops."],
+["Who are you","tuko bot robot name human","I’m Tuko, a little helper bot for Tuskova Art House. I can answer questions about paintings, orders and workshops, and our team will help with anything else."],
+["The artist","artist artists painter team volunteers volunteer founder laasya who","Right now every painting is by Laasya V, our founder and artist. Volunteers and a team will join as the workshops grow. <a href='#artist'>Meet Laasya</a>."],
+["Thanks","thanks thank bye goodbye ok okay great","You’re welcome! Come back any time."]];
+const tm=$("#tm"),say=(h,c)=>{const d=document.createElement("div");d.className="m "+c;d.innerHTML=h;tm.append(d);tm.scrollTop=1e5};
+const chips=()=>$("#tq").innerHTML=FAQ.slice(0,7).map((f,i)=>`<button data-f="${i}">${f[0]}</button>`).join("");
+const reply=h=>setTimeout(()=>{say(h,"b")},450);let opened=0;
+$("#tk").onclick=()=>{const p=$("#tp");p.hidden=!p.hidden;if(!p.hidden&&!opened){opened=1;say("Hi, I’m Tuko, the Tuskova Art House helper! 🎨","b");reply("We sell handmade paintings and run fun art workshops for children, and part of every sale helps fund those workshops. What would you like to know?");chips()}};
+$("#tq").onclick=e=>{const i=e.target.dataset.f;if(i){say(FAQ[i][0],"u");reply(FAQ[i][2])}};
+$("#tf").onsubmit=()=>{const v=$("#ti").value.trim().toLowerCase();if(!v)return;say($("#ti").value,"u");$("#ti").value="";
+ const T=(v+(/who are you|what are you|your name/.test(v)?" tuko":"")).match(/[a-z]+/g)||[];let b=0,s=0;FAQ.forEach((f,i)=>{const k=f[1].split(" ").filter(w=>T.some(x=>x==w||(w.length>3&&x.startsWith(w)))).length;if(k>s){s=k;b=i}});
+ reply(s?FAQ[b][2]:"I’m not sure about that one, but I’d love to help. Tap one of the questions above, or use the <a href='#order'>order form</a> and we will help.")};
+
+$("#tx").onclick=()=>$("#tp").hidden=true;
+})();
+</script></body></html>

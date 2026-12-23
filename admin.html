@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Artist portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f1e6;--card:#fffaf2;--ink:#2b1c24;--main:#6e1b37;--line:#6e1b3730;--sand:#e6dac6;--bad:#b02a37}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--ink);font:15px/1.55 Manrope,system-ui,sans-serif}
+h1,h2,h3,.lo{font-family:Marcellus,Georgia,serif;font-weight:400}h3{margin-bottom:10px}[hidden]{display:none!important}a{color:var(--main)}
+.btn{background:var(--main);color:#fff8ee;border:0;border-radius:24px;padding:9px 20px;font:700 .9rem Manrope;cursor:pointer;text-decoration:none;display:inline-block}.btn.o{background:none;border:2px solid var(--main);color:var(--main)}.btn.d{background:var(--bad)}
+#login{min-height:100vh;display:grid;place-items:center;padding:20px}.lc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:40px;max-width:400px;text-align:center;box-shadow:0 20px 50px #2b1c2420}.lc h1{color:var(--main);margin-bottom:8px}.lc p{margin-bottom:20px}#gb{display:flex;justify-content:center}
+aside{position:fixed;left:14px;top:14px;bottom:14px;width:218px;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 12px 36px #2b1c2420;padding:18px 12px;display:flex;flex-direction:column;gap:3px;z-index:5}
+aside a{display:flex;justify-content:space-between;align-items:center;color:inherit;text-decoration:none;padding:9px 14px;border-radius:12px;font-weight:600}aside a:hover{background:var(--sand)}aside a.on{background:var(--main);color:#fff8ee}aside small{opacity:.6;font-weight:600;font-size:.68rem}
+main{margin-left:250px;padding:20px 28px 60px}.tb{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:22px}.tb h1{font-size:1.9rem;color:var(--main);margin-right:auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:18px;overflow-x:auto}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:18px}.kp div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}.kp b{display:block;font:2rem Marcellus,serif;color:var(--main)}.kp span{font-size:.82rem;opacity:.75}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);font-size:.9rem;vertical-align:middle}th{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;opacity:.7}tr.cl{cursor:pointer}tr.cl:hover{background:var(--sand)}
+.pill{padding:2px 10px;border-radius:12px;font-size:.75rem;font-weight:700;background:var(--sand);white-space:nowrap}.p-new{background:#fde6c8;color:#8a4b00}.p-confirmed,.p-delivered,.p-done,.p-sold{background:#d6efdc;color:#1d5c37}.p-cancelled{background:#f4d4d7;color:#8e1f2a}.p-quoted,.p-proposed,.p-call,.p-shipped,.p-in{background:#dde4f8;color:#2a3f8f}
+.tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}.tabs button{border:1px solid var(--main);background:none;color:var(--main);border-radius:20px;padding:5px 16px;font:700 .85rem Manrope;cursor:pointer}.tabs .on{background:var(--main);color:#fff8ee}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}.pc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;cursor:pointer}.pc img{width:100%;aspect-ratio:1;object-fit:contain;background:var(--sand);display:block}.pc b{display:block;font-size:.9rem;margin:6px 0 3px}
+dialog{border:0;border-radius:18px;background:var(--card);color:var(--ink);width:min(560px,94vw);padding:24px;margin:auto;max-height:92vh}dialog::backdrop{background:#000a}dialog h2{color:var(--main);margin-bottom:6px}
+label{display:block;font-weight:600;font-size:.85rem;margin-top:10px}input,select,textarea{width:100%;padding:9px;border:1px solid #6e1b3770;border-radius:10px;background:#fffdf8;color:#2b1c24;font:inherit;margin-top:3px}label.ck{display:flex;gap:8px;align-items:center}.ck input{width:auto;margin:0}.r2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.bt{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+.mut{opacity:.7;font-size:.88rem}#toast{position:fixed;bottom:20px;left:50%;translate:-50% 0;background:var(--ink);color:#fff;padding:10px 20px;border-radius:20px;z-index:50;opacity:0;transition:opacity .3s;pointer-events:none}#toast.on{opacity:1}
+.ban{background:#fde6c8;border-radius:12px;padding:8px 14px;font-size:.85rem;margin-bottom:14px}#pv{width:100%;max-height:220px;object-fit:contain;background:var(--sand);margin-top:8px;border-radius:8px}
+@media(max-width:800px){aside{inset:auto 0 0 0;width:auto;flex-direction:row;overflow-x:auto;border-radius:18px 18px 0 0;padding:8px}aside a{white-space:nowrap}aside .lo,aside .vs{display:none}main{margin:0;padding:16px 14px 90px}}
+</style></head><body>
+<div id="login"><div class="lc"><h1>Artist portal</h1><p>Tuskova Art House</p><div id="gb"></div><p id="lm" class="mut" style="margin:16px 0 0"></p></div></div>
+<div id="app" hidden><aside id="sd"></aside><main><header class="tb"><h1 id="pt"></h1><span id="demo" class="ban" style="margin:0" hidden>Demo mode: sample data, nothing is saved</span><span id="me" class="mut"></span><button class="btn o" id="so">Sign out</button></header><div id="pg"></div></main></div>
+<dialog id="md"></dialog><div id="toast"></div>
+<script src="config.js"></script>
+<script>
+const C=window.TUSKOVA||{},DEMO=!C.API;let TOK=sessionStorage.tok||"",ME="";
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],md=$("#md");
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt=d=>d?new Date(d).toLocaleString("en-IN",{dateStyle:"medium",timeStyle:"short"}):"",rs=n=>"₹"+(+n||0).toLocaleString("en-IN");
+const img=u=>!u?"":/^(photos\/|http|data:)/.test(u)?u:"https://lh3.googleusercontent.com/d/"+u+"=w500";
+let tt;const toast=m=>{const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2500)};
+const ST=["New","Quoted","Confirmed","In progress","Shipped","Delivered","Cancelled"],WST=["New","Call planned","Proposed","Confirmed","Done","Cancelled"];
+const pill=s=>`<span class="pill p-${String(s).split(" ")[0].toLowerCase()}">${esc(s)}</span>`,wa=p=>{p=String(p).replace(/\D/g,"");return"https://wa.me/"+(p.length==10?"91":"")+p};
+const fld=(l,n,v="",t="text",o)=>`<label>${l}${o?`<select name="${n}">${o.map(x=>`<option${x==v?" selected":""}>${x}</option>`).join("")}</select>`:t=="area"?`<textarea name="${n}" rows="3">${esc(v)}</textarea>`:`<input name="${n}" type="${t}" value="${esc(v)}">`}</label>`;
+md.onclick=e=>{if(e.target===md)md.close()};
+
+// --- demo data (used until your Google backend is connected)
+let DB=null;
+async function seed(){const cat=window.CATALOGUE||await fetch("catalogue.json").then(r=>r.json()).catch(()=>[]),ids=cat.map(c=>c.id),rnd=n=>Math.floor(Math.random()*n),day=864e5,ev=[],now=new Date().toISOString();
+ for(let d=0;d<45;d++)for(let v=0;v<5+rnd(14);v++){const sid="s"+d+"_"+v,t=Date.now()-d*day-rnd(day),e=(o,ty,id)=>({ts:new Date(t+o).toISOString(),type:ty,itemId:id,sid,device:rnd(3)?"mobile":"desktop",ref:["","instagram.com","google.com"][rnd(3)]});ev.push(e(0,"visit",""));for(let k=rnd(4);k>0&&ids.length;k--)ev.push(e(k*40000,"open",ids[rnd(ids.length)]));if(!rnd(8)&&ids.length)ev.push(e(2e5,"ask",ids[rnd(ids.length)]))}
+ const o=(i,type,name,st,q)=>({id:"o"+i,created:new Date(Date.now()-i*2*day).toISOString(),type,name,phone:"9876543210",email:i%2?"":"a@example.com",itemId:type=="Ready"?"36":"",itemTitle:type=="Ready"?"Balance of Opposites":"",finish:"Stretched canvas, unframed",details:type=="Custom"?"Custom: a painting of my dog Bruno in a garden":"I want to buy: Balance of Opposites",status:st,quoted:q,advance:"",due:"",notes:"",updated:now});
+ DB={Paintings:cat,Events:ev,Orders:[o(1,"Custom","Priya Sharma","New",""),o(2,"Ready","Rohit Verma","Quoted","2200"),o(3,"Custom","Anitha Rao","In progress","1800"),o(5,"Custom","Kiran Das","Delivered","2500"),o(7,"Ready","Meera Nair","Delivered","1800")],
+ Workshops:[{id:"w1",created:now,name:"Sunrise Apartments",org:"Residents Welfare Association",phone:"9000000001",children:"25",ages:"6 to 9",callTime:"2026-12-28T17:00",status:"New",location:"",eventDate:"",notes:"",updated:now},{id:"w2",created:now,name:"Little Stars Playschool",org:"",phone:"9000000002",children:"18",ages:"Mixed ages",callTime:"2027-01-05T11:00",status:"Confirmed",location:"Playschool hall, Madhapur",eventDate:"2027-01-20",notes:"Bring aprons",updated:now}]}}
+async function demo(a,p){if(!DB)await seed();const L=DB[p.sheet];
+ if(a=="me")return"demo@tuskova";if(a=="list")return structuredClone(L||[]);
+ if(a=="save"){(p.rows||[p.row]).forEach(r=>{r={...r};if(!r.id)r.id=Math.random().toString(36).slice(2,8);r.updated=new Date().toISOString();if(!r.created&&p.sheet!="Paintings")r.created=r.updated;const i=L.findIndex(x=>x.id==r.id);i<0?L.push(r):Object.assign(L[i],r)});return 1}
+ if(a=="del"){DB[p.sheet]=L.filter(x=>x.id!=p.id);return 1}if(a=="upload")return"data:image/jpeg;base64,"+p.data}
+async function api(a,p={}){if(DEMO)return demo(a,p);const r=await fetch(C.API,{method:"POST",body:JSON.stringify({action:a,tok:TOK,...p})}),j=await r.json();if(!j.ok){if(j.error=="auth")out("Your session ended. Please sign in again.");throw new Error(j.error)}return j.data}
+
+// --- sign in
+function out(m){TOK="";sessionStorage.tok="";$("#app").hidden=true;$("#login").hidden=false;$("#lm").textContent=m||""}
+async function enter(){try{ME=await api("me");start()}catch(e){out(e.message=="denied"?"This Google account does not have access to the portal.":"Please sign in.")}}
+$("#so").onclick=()=>{try{google.accounts.id.disableAutoSelect()}catch{}out("")};
+if(DEMO){$("#gb").innerHTML='<button class="btn" id="dm">Enter demo portal</button>';$("#lm").textContent="Demo mode: sample data. Connect your Google backend to go live.";$("#dm").onclick=enter}
+else{const s=document.createElement("script");s.src="https://accounts.google.com/gsi/client";s.onload=()=>{google.accounts.id.initialize({client_id:C.CLIENT_ID,callback:r=>{TOK=r.credential;sessionStorage.tok=TOK;enter()}});google.accounts.id.renderButton($("#gb"),{theme:"outline",size:"large",shape:"pill"});if(TOK)enter()};document.head.append(s)}
+
+// --- shell
+const PAGES={analytics:["Analytics",pAn],orders:["Orders",pOr],paintings:["Paintings",pPa],sketchbook:["Sketchbook",soon],about:["About and team",soon],workshops:["Workshop requests",pWk],gallery:["Workshop gallery",soon]};
+const SOON={sketchbook:"For now, tick “Show in sketchbook” on any painting in Paintings and set its page number.",about:"You will add volunteers here with photo, bio, role and joining date.",gallery:"You will upload workshop photos and video links here. A Gallery section appears on the site after your first upload."};
+function start(){$("#login").hidden=true;$("#app").hidden=false;$("#me").textContent=ME;$("#demo").hidden=!DEMO;
+ $("#sd").innerHTML=`<div class="lo" style="font-size:1.25rem;color:var(--main);padding:6px 14px 14px">Tuskova Art House<br><small style="font:600 .68rem Manrope;opacity:.6">ARTIST PORTAL</small></div>`+Object.keys(PAGES).map(k=>`<a href="#${k}" data-k="${k}">${PAGES[k][0]}${SOON[k]?"<small>soon</small>":""}</a>`).join("")+`<a class="vs" href="index.html" style="margin-top:auto">View website</a>`;route()}
+function route(){const h=location.hash.slice(1),k=PAGES[h]?h:"analytics";$$("#sd a[data-k]").forEach(a=>a.classList.toggle("on",a.dataset.k==k));$("#pt").textContent=PAGES[k][0];PAGES[k][1]($("#pg"),k).catch(e=>$("#pg").innerHTML='<p class="card">Something went wrong: '+esc(e.message)+'</p>')}
+addEventListener("hashchange",()=>!$("#app").hidden&&route());
+async function soon(el,k){el.innerHTML=`<div class="card"><h3>Coming in the next version</h3><p>${SOON[k]}</p></div>`}
+
+// --- analytics
+async function pAn(el,k,days=30){el.innerHTML='<p class="mut">Loading…</p>';
+ const [ev,or,wk,pa]=await Promise.all(["Events","Orders","Workshops","Paintings"].map(s=>api("list",{sheet:s,days})));
+ const since=Date.now()-days*864e5,inr=r=>new Date(r.created)>=since,evs=ev.filter(e=>new Date(e.ts)>=since),T=t=>evs.filter(e=>e.type==t),pp=id=>pa.find(p=>p.id==id)||{},name=id=>pp(id).title||"Painting "+id;
+ const sold=pa.filter(p=>p.status=="Sold"&&(!p.soldDate||new Date(p.soldDate)>=since)).length,fresh=or.filter(o=>o.status=="New").length+wk.filter(w=>w.status=="New").length;
+ const kp=[["Visitors",new Set(evs.map(e=>e.sid)).size],["Painting views",T("open").length],["Buy and ask clicks",T("ask").length],["Sold paintings",sold],["Custom requests",or.filter(o=>o.type=="Custom"&&inr(o)).length],["Workshop requests",wk.filter(inr).length]];
+ const days_=[...Array(days)].map((_,i)=>{const d=new Date(Date.now()-(days-1-i)*864e5).toLocaleDateString("en-CA"),x=evs.filter(e=>new Date(e.ts).toLocaleDateString("en-CA")==d);return{d,v:new Set(x.map(e=>e.sid)).size,o:x.filter(e=>e.type=="open").length}}),mx=Math.max(1,...days_.map(x=>Math.max(x.v,x.o))),w=600/days;
+ const top={},ask={};T("open").forEach(e=>top[e.itemId]=(top[e.itemId]||0)+1);T("ask").forEach(e=>ask[e.itemId]=(ask[e.itemId]||0)+1);const tl=Object.keys(top).sort((a,b)=>top[b]-top[a]).slice(0,8);
+ const sum=(f)=>or.filter(f).reduce((s,o)=>s+(+o.quoted||0),0),rev=sum(o=>o.status=="Delivered"),pipe=sum(o=>["Confirmed","In progress","Shipped"].includes(o.status)),adv=or.filter(o=>!["Delivered","Cancelled"].includes(o.status)).reduce((s,o)=>s+(+o.advance||0),0);
+ el.innerHTML=`${fresh?`<p class="ban">You have <b>${fresh}</b> new request${fresh>1?"s":""} waiting. <a href="#orders">Orders</a> · <a href="#workshops">Workshops</a></p>`:""}
+ <div class="tabs">${[7,30,90].map(n=>`<button data-d="${n}" class="${n==days?"on":""}">Last ${n} days</button>`).join("")}</div>
+ <div class="kp">${kp.map(([l,v])=>`<div><b>${v}</b><span>${l}</span></div>`).join("")}</div>
+ <div class="card"><h3>Visitors and painting views, by day</h3><svg viewBox="0 0 600 130" style="width:100%">${days_.map((x,i)=>`<rect x="${i*w+1}" y="${120-x.v/mx*110}" width="${w/2-1}" height="${x.v/mx*110}" fill="#6e1b37"><title>${x.d}: ${x.v} visitors</title></rect><rect x="${i*w+w/2}" y="${120-x.o/mx*110}" width="${w/2-1}" height="${x.o/mx*110}" fill="#e3a1b4"><title>${x.d}: ${x.o} views</title></rect>`).join("")}</svg><p class="mut">Dark bars: visitors · Light bars: painting views</p></div>
+ <div class="card"><h3>Most viewed paintings</h3>${tl.length?`<table><tr><th></th><th>Painting</th><th>Views</th><th>Clicks to buy or ask</th></tr>${tl.map(i=>`<tr><td style="width:52px"><img src="${img(pp(i).img)}" alt="" style="width:44px;height:44px;object-fit:contain;background:var(--sand)"></td><td>${esc(name(i))}</td><td>${top[i]}</td><td>${ask[i]||0}</td></tr>`).join("")}</table>`:'<p class="mut">No views yet.</p>'}</div>
+ <div class="card"><h3>Finance (early view)</h3><div class="kp"><div><b>${rs(rev)}</b><span>Delivered orders</span></div><div><b>${rs(pipe)}</b><span>In progress</span></div><div><b>${rs(adv)}</b><span>Advances received</span></div></div><p class="mut">Expenses, the workshop funding share and profit will come in a later version.</p></div>
+ <div class="card"><h3>Recent activity</h3><table><tr><th>When</th><th>What</th><th>Painting</th><th>Device</th><th>From</th></tr>${evs.slice().sort((a,b)=>b.ts>a.ts?1:-1).slice(0,25).map(e=>`<tr><td>${fmt(e.ts)}</td><td>${{visit:"Visited the site",open:"Opened a painting",ask:"Clicked buy or ask"}[e.type]||esc(e.type)}</td><td>${e.itemId?esc(name(e.itemId)):""}</td><td>${esc(e.device)}</td><td>${esc(e.ref)}</td></tr>`).join("")}</table></div>`;
+ $$("[data-d]",el).forEach(b=>b.onclick=()=>pAn(el,k,+b.dataset.d))}
+
+// --- orders (custom requests and ready-made orders)
+async function pOr(el,k,tab="Custom",flt="All"){const all=await api("list",{sheet:"Orders"}),l=all.filter(o=>o.type==tab&&(flt=="All"||o.status==flt)).sort((a,b)=>b.created>a.created?1:-1),again=(t,f)=>pOr(el,k,t,f);
+ el.innerHTML=`<div class="tabs">${["Custom","Ready"].map(t=>`<button data-t="${t}" class="${t==tab?"on":""}">${t=="Custom"?"Custom requests":"Ready-made orders"} (${all.filter(o=>o.type==t).length})</button>`).join("")}<button data-add>+ Add order</button></div>
+ <div class="tabs">${["All",...ST].map(s=>`<button data-s="${s}" class="${s==flt?"on":""}">${s}</button>`).join("")}</div>
+ <div class="card">${l.length?`<table><tr><th>Date</th><th>Customer</th><th>For</th><th>Status</th><th>Quote</th></tr>${l.map(o=>`<tr class="cl" data-id="${o.id}"><td>${fmt(o.created)}</td><td>${esc(o.name)}<br><span class="mut">${esc(o.phone)}</span></td><td>${esc(o.itemTitle||String(o.details).slice(0,60))}</td><td>${pill(o.status)}</td><td>${o.quoted?rs(o.quoted):""}</td></tr>`).join("")}</table>`:'<p class="mut">Nothing here yet. New requests from the website appear here.</p>'}</div>`;
+ $$("[data-t]",el).forEach(b=>b.onclick=()=>again(b.dataset.t,"All"));$$("[data-s]",el).forEach(b=>b.onclick=()=>again(tab,b.dataset.s));
+ $$("tr.cl",el).forEach(r=>r.onclick=()=>ordModal(all.find(o=>o.id==r.dataset.id),()=>again(tab,flt)));$("[data-add]",el).onclick=()=>ordModal({type:tab},()=>again(tab,flt))}
+function ordModal(o,done){const nw=!o.id;
+ md.innerHTML=`<form><h2>${nw?"Add an order":"Order from "+esc(o.name)}</h2>${nw?fld("Type","type",o.type,"text",["Custom","Ready"])+fld("Customer name","name")+fld("Phone","phone","","tel")+fld("Email","email","","email")+fld("Painting (title)","itemTitle")+fld("Details","details","","area"):`<p class="mut">${fmt(o.created)} · ${esc(o.type)}${o.itemTitle?" · "+esc(o.itemTitle):""} · Finish: ${esc(o.finish||"not chosen")}</p><p style="margin:8px 0">${esc(o.details)}</p><p><a href="tel:${esc(o.phone)}">Call</a> · <a href="${wa(o.phone)}" target="_blank">WhatsApp</a>${o.email?` · <a href="mailto:${esc(o.email)}">Email</a>`:""}</p>`}
+ ${fld("Status","status",o.status||"New","text",ST)}<div class="r2">${fld("Quoted price (₹)","quoted",o.quoted,"number")}${fld("Advance received (₹)","advance",o.advance,"number")}</div>${fld("Due date","due",o.due,"date")}${fld("Notes (private)","notes",o.notes,"area")}
+ ${o.type=="Ready"&&o.itemId?'<label class="ck"><input type="checkbox" name="sold"> Mark this painting as Sold when I save</label>':""}
+ <div class="bt"><button class="btn">Save</button><button type="button" class="btn o" data-x>Cancel</button>${nw?"":'<button type="button" class="btn d" data-del>Delete</button>'}</div></form>`;
+ const f=$("form",md);f.onsubmit=async e=>{e.preventDefault();const v=Object.fromEntries(new FormData(f)),sold=v.sold;delete v.sold;await api("save",{sheet:"Orders",row:{...o,...v}});
+  if(sold&&o.itemId)await api("save",{sheet:"Paintings",row:{id:o.itemId,status:"Sold",soldDate:new Date().toISOString().slice(0,10)}});md.close();toast("Saved");done()};
+ $("[data-x]",f).onclick=()=>md.close();const d=$("[data-del]",f);if(d)d.onclick=async()=>{if(confirm("Delete this order for good?")){await api("del",{sheet:"Orders",id:o.id});md.close();done()}};md.showModal()}
+
+// --- paintings
+function frameImg(im,fr){const s=Math.min(1,1400/Math.max(im.width,im.height)),w=im.width*s,h=im.height*s,c=document.createElement("canvas");
+ if(!fr){c.width=w;c.height=h;c.getContext("2d").drawImage(im,0,0,w,h);return c}
+ const m=Math.round(.02*Math.max(w,h)),p=Math.round(.14*(Math.max(w,h)+2*m));c.width=w+2*m+2*p;c.height=h+2*m+2*p;const x=c.getContext("2d"),g=x.createRadialGradient(c.width/2,c.height*.45,10,c.width/2,c.height/2,c.width*.7);g.addColorStop(0,"#f1e8d8");g.addColorStop(1,"#decfbd");x.fillStyle=g;x.fillRect(0,0,c.width,c.height);
+ x.shadowColor="rgba(58,38,30,.4)";x.shadowBlur=p*.35;x.shadowOffsetY=p*.14;x.fillStyle="#fffdf8";x.fillRect(p,p,w+2*m,h+2*m);x.shadowColor="transparent";x.drawImage(im,p+m,p+m,w,h);return c}
+async function pPa(el,k,flt="Active",q=""){const all=await api("list",{sheet:"Paintings"}),l=all.filter(p=>(flt=="Archived"?p.archived=="Y":p.archived!="Y"&&(flt=="Active"||p.status==flt))&&(p.title+p.tags).toLowerCase().includes(q.toLowerCase())).sort((a,b)=>(+a.sortOrder||999)-(+b.sortOrder||999)),again=(f,s)=>pPa(el,k,f,s);
+ el.innerHTML=`<div class="tabs">${["Active","Ready","Sold","Showcase","Archived"].map(s=>`<button data-s="${s}" class="${s==flt?"on":""}">${s}</button>`).join("")}<button data-add>+ Add painting</button>${all.length?"":'<button data-imp>Import starter catalogue</button>'}</div>
+ <input id="sq" placeholder="Search paintings, then press Enter" value="${esc(q)}" style="max-width:320px;margin-bottom:8px"><p class="mut" style="margin-bottom:14px">Changes show on the website within about 5 minutes.</p>
+ <div class="grid">${l.map(p=>`<div class="pc" data-id="${p.id}"><img src="${img(p.img)}" alt=""><b>${esc(p.title)}</b>${pill(p.status)} ${p.price?`<span class="mut">${rs(p.price)}</span>`:""}</div>`).join("")||'<p class="mut">No paintings here.</p>'}</div>`;
+ $$("[data-s]",el).forEach(b=>b.onclick=()=>again(b.dataset.s,q));$("#sq").onchange=e=>again(flt,e.target.value);
+ $$(".pc",el).forEach(c=>c.onclick=()=>paModal(all.find(p=>p.id==c.dataset.id),all,()=>again(flt,q)));$("[data-add]",el).onclick=()=>paModal({},all,()=>again(flt,q));
+ const im=$("[data-imp]",el);if(im)im.onclick=async()=>{const cat=window.CATALOGUE||await fetch("catalogue.json").then(r=>r.json());await api("save",{sheet:"Paintings",rows:cat});toast("Imported "+cat.length+" paintings");again(flt,q)}}
+function paModal(p,all,done){const nw=!p.id,ck=(n,l,v)=>`<label class="ck"><input type="checkbox" id="${n}"${v=="Y"?" checked":""}> ${l}</label>`;
+ md.innerHTML=`<form><h2>${nw?"Add a painting":"Edit painting"}</h2><label>Photo<input type="file" id="pf" accept="image/*"></label>${nw?'<label class="ck"><input type="checkbox" id="fr" checked> Add the Tuskova frame (cream backdrop and shadow)</label>':""}${p.img?`<img id="pv" src="${img(p.img)}" alt="">`:'<img id="pv" alt="" hidden>'}
+ ${fld("Title","title",p.title)}${fld("Description","desc",p.desc,"area")}${fld("Tags (separate with commas)","tags",p.tags)}<div class="r2">${fld("Price (₹)","price",p.price,"number")}${fld("Status","status",p.status||"Showcase","text",["Ready","Sold","Showcase","Workshop only"])}</div>
+ <div class="r2">${fld("Medium","medium",p.medium||"Canvas painting","text",["Canvas painting","Wood painting","Colour sketch","Pen and pencil art"])}${fld("Size","size",p.size)}</div>
+ ${ck("cu","Show in Custom work samples",p.custom)}${ck("sk","Show in the sketchbook",p.sketch)}<div class="r2">${fld("Sketchbook page number","sketchOrder",p.sketchOrder,"number")}${fld("Sold on (date)","soldDate",p.soldDate,"date")}</div>${fld("Position on site (smaller shows first)","sortOrder",p.sortOrder,"number")}
+ <div class="bt"><button class="btn">Save</button><button type="button" class="btn o" data-x>Cancel</button>${nw?"":`<button type="button" class="btn d" data-ar>${p.archived=="Y"?"Restore":"Archive"}</button>`}</div></form>`;
+ const f=$("form",md);let pend=null;const pf=$("#pf"),fr=$("#fr");
+ pf.onchange=()=>{const file=pf.files[0];if(!file)return;const im=new Image();im.onload=()=>{const c=frameImg(im,fr&&fr.checked);$("#pv").src=c.toDataURL("image/jpeg",.7);$("#pv").hidden=false;pend=()=>c.toDataURL("image/jpeg",.86).split(",")[1]};im.src=URL.createObjectURL(file)};if(fr)fr.onchange=pf.onchange;
+ const save=async row=>{await api("save",{sheet:"Paintings",row});md.close();toast("Saved");done()};
+ f.onsubmit=async e=>{e.preventDefault();const v=Object.fromEntries(new FormData(f));["cu","sk","fr","pf"].forEach(x=>delete v[x]);const row={...p,...v,custom:$("#cu").checked?"Y":"N",sketch:$("#sk").checked?"Y":"N"};
+  if(nw&&!row.sortOrder)row.sortOrder=String(Math.max(0,...all.map(x=>+x.sortOrder||0))+1);if(row.status=="Sold"&&!row.soldDate)row.soldDate=new Date().toISOString().slice(0,10);
+  if(pend){toast("Uploading photo…");row.img=await api("upload",{name:(row.title||"painting")+".jpg",mime:"image/jpeg",data:pend(),folder:"Paintings"})}await save(row)};
+ $("[data-x]",f).onclick=()=>md.close();const a=$("[data-ar]",f);if(a)a.onclick=()=>save({...p,archived:p.archived=="Y"?"N":"Y"});md.showModal()}
+
+// --- workshop requests
+async function pWk(el,k,flt="All"){const all=await api("list",{sheet:"Workshops"}),l=all.filter(w=>flt=="All"||w.status==flt).sort((a,b)=>b.created>a.created?1:-1),again=f=>pWk(el,k,f);
+ el.innerHTML=`<div class="tabs">${["All",...WST].map(s=>`<button data-s="${s}" class="${s==flt?"on":""}">${s}</button>`).join("")}<button data-add>+ Add event</button></div>
+ <div class="card">${l.length?`<table><tr><th>Received</th><th>Group</th><th>Children</th><th>Status</th><th>Location</th><th>Event date</th></tr>${l.map(w=>`<tr class="cl" data-id="${w.id}"><td>${fmt(w.created)}</td><td>${esc(w.name)}<br><span class="mut">${esc(w.org)}</span></td><td>${esc(w.children)} · ${esc(w.ages)}</td><td>${pill(w.status)}</td><td>${esc(w.location)}</td><td>${esc(w.eventDate)}</td></tr>`).join("")}</table>`:'<p class="mut">No workshop requests yet.</p>'}</div>`;
+ $$("[data-s]",el).forEach(b=>b.onclick=()=>again(b.dataset.s));$$("tr.cl",el).forEach(r=>r.onclick=()=>wkModal(all.find(w=>w.id==r.dataset.id),()=>again(flt)));$("[data-add]",el).onclick=()=>wkModal({},()=>again(flt))}
+function wkModal(w,done){const nw=!w.id;
+ md.innerHTML=`<form><h2>${nw?"Add a workshop":esc(w.name)}</h2>${nw?fld("Group or school","name")+fld("Organisation","org")+fld("Phone","phone","","tel")+fld("Number of children","children","","number")+fld("Age group","ages"):`<p class="mut">${esc(w.org)} · ${esc(w.children)} children · ages ${esc(w.ages)}<br>Call requested: ${fmt(w.callTime)}</p><p><a href="tel:${esc(w.phone)}">Call</a> · <a href="${wa(w.phone)}" target="_blank">WhatsApp</a></p>`}
+ ${fld("Status","status",w.status||"New","text",WST)}${fld("Location (final venue)","location",w.location)}${fld("Event date","eventDate",w.eventDate,"date")}${fld("Notes and checklist","notes",w.notes,"area")}
+ <div class="bt"><button class="btn">Save</button><button type="button" class="btn o" data-x>Cancel</button>${nw?"":'<button type="button" class="btn d" data-del>Delete</button>'}</div></form>`;
+ const f=$("form",md);f.onsubmit=async e=>{e.preventDefault();await api("save",{sheet:"Workshops",row:{...w,...Object.fromEntries(new FormData(f))}});md.close();toast("Saved");done()};
+ $("[data-x]",f).onclick=()=>md.close();const d=$("[data-del]",f);if(d)d.onclick=async()=>{if(confirm("Delete this for good?")){await api("del",{sheet:"Workshops",id:w.id});md.close();done()}};md.showModal()}
+</script></body></html>
