@@ -32,7 +32,7 @@ const C=window.TUSKOVA||{},DEMO=!C.API;let TOK=sessionStorage.tok||"",ME="";
 const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],md=$("#md");
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmt=d=>d?new Date(d).toLocaleString("en-IN",{dateStyle:"medium",timeStyle:"short"}):"",rs=n=>"₹"+(+n||0).toLocaleString("en-IN");
-const img=u=>!u?"":/^(photos\/|http|data:)/.test(u)?u:"https://lh3.googleusercontent.com/d/"+u+"=w500";
+const img=u=>!u?"":/^(photos\/|http|data:)/i.test(u)?u:"https://lh3.googleusercontent.com/d/"+u+"=w500";
 let tt;const toast=m=>{const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2500)};
 const ST=["New","Quoted","Confirmed","In progress","Shipped","Delivered","Cancelled"],WST=["New","Call planned","Proposed","Confirmed","Done","Cancelled"];
 const pill=s=>`<span class="pill p-${String(s).split(" ")[0].toLowerCase()}">${esc(s)}</span>`,wa=p=>{p=String(p).replace(/\D/g,"");return"https://wa.me/"+(p.length==10?"91":"")+p};
